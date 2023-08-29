@@ -3,7 +3,7 @@ import os
 import openai
 
 #Initializing the api key
-key = "REDACTED"
+key = ""
 
 #Initializing the main function
 def getCountryImage(country):
